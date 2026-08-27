@@ -65,14 +65,23 @@ End-to-end adaptive training platform with a multi-layer RAG pipeline (DeepSeek 
 *University team project (2 members) — owned RAG pipeline & backend · Python, FastAPI, JS/TS*
 FastAPI service exposing a graph-based multi-step RAG pipeline over REST, with a document-cleaning module for PDF ingestion. Prototyped locally with Ollama, then migrated inference to the Grok API for production quality.
 
+**[Codaro Hackathon 2026 — Telegram Bot](https://github.com/MykhailoOl/CodaroHackathon2026)**
+*Team of 3 — 🏆 3rd place out of 12 teams · Java, Spring, Telegram Bot API, ElevenLabs (Lab11) API*
+Java/Spring-backed Telegram bot built in a 24-hour hackathon sprint, integrating the ElevenLabs (Lab11) API for voice/audio features on top of a Spring backend handling bot logic and API orchestration.
+
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MykhailoOl&show_icons=true&theme=default&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MykhailoOl&layout=compact&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MykhailoOl&show_icons=true&hide_border=true&count_private=true&cache_seconds=1800" alt="Michal's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MykhailoOl&layout=compact&hide_border=true&cache_seconds=1800" alt="Top languages" />
 </p>
+
+<!-- If these badges show "Error Fetching Resource" it's almost always the public
+     vercel.app instance being rate-limited, not your account. Give it a few
+     minutes and refresh, or see the note below about self-hosting your own
+     instance if it keeps happening. -->
 
 ---
 
